@@ -1,0 +1,99 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #fff3b0;
+  transition: background 0.12s;
+  min-height: 56px;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item:hover {
+  background: #fffde7;
+}
+
+.completed .text {
+  text-decoration: line-through;
+  color: #bdb76b;
+}
+
+.checkbox {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  flex-shrink: 0;
+  transition: background 0.15s, border-color 0.15s;
+  color: var(--color-text);
+}
+
+.checkboxChecked {
+  background: var(--color-primary);
+  border-color: var(--color-primary-dark);
+}
+
+.text {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.4;
+  word-break: break-word;
+  color: var(--color-text);
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.item:hover .actions {
+  opacity: 1;
+}
+
+.iconBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  transition: background 0.12s, color 0.12s;
+}
+
+.iconBtn:hover {
+  background: var(--color-primary-light);
+  color: var(--color-text);
+}
+
+.deleteBtn:hover {
+  background: #fee2e2;
+  color: var(--color-danger);
+}
+
+.editRow {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.editInput {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  outline: none;
+  background: var(--color-primary-bg);
+  color: var(--color-text);
+}
